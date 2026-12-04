@@ -6,11 +6,11 @@ Follow the **Loose Sand Column Collapse** tutorial to build a 2D model in GeoXPM
 
 https://github.com/user-attachments/assets/83be1ae1-4afb-4558-9cbd-df19a56330b2
 
-[Open the watch page](https://github.com/tienlk2004/graindays26-tutorials/issues/1) · [Download the MP4](https://github.com/tienlk2004/graindays26-tutorials/raw/refs/heads/main/GeoXPM-C-Loose-Sand-Collapse.mp4)
+[Open the watch page](https://github.com/tienlk2004/graindays26-tutorials/issues/1) · [Download the MP4](https://github.com/tienlk2004/graindays26-tutorials/raw/refs/heads/main/GeoXPM-Loose-Sand-Collapse.mp4)
 
 ## Workshop materials
 
-- [Experiment notes and illustrated GeoXPM tutorial (PDF)](GeoXPM-C-Loose-Sand-Collapse-Combined.pdf) — the experiment comes first (pages 1–4), followed by the GeoXPM walkthrough (pages 5–11).
+- [Experiment notes and illustrated GeoXPM tutorial (PDF)](GeoXPM-Loose-Sand-Collapse-Combined.pdf) — the experiment comes first (pages 1–4), followed by the GeoXPM walkthrough (pages 5–11).
 
 ## Download GeoXPM
 
