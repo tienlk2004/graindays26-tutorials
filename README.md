@@ -1,18 +1,21 @@
 # Grain Days 2026 — GeoXPM tutorials
 
-Follow the **Loose Sand Column Collapse** tutorial to build a 2D model in GeoXPM, run the simulation, and explore the results in ParaView.
+Follow the **Loose Sand Column Collapse** tutorial to build a 2D model in GeoXPM C, run the simulation, and explore the results in its built-in ParaView viewer.
 
 ## Watch the tutorial
 
-https://github.com/user-attachments/assets/80ca301b-b2ce-4b4f-a2c0-ef5c07433a67
+https://github.com/user-attachments/assets/83be1ae1-4afb-4558-9cbd-df19a56330b2
 
-[Open the watch page](https://github.com/tienlk2004/graindays26-tutorials/issues/1) · [Download the MP4](https://github.com/tienlk2004/graindays26-tutorials/raw/refs/heads/main/GeoXPM-Loose-Sand-Column-Collapse-Heart.mp4)
+[Open the watch page](https://github.com/tienlk2004/graindays26-tutorials/issues/1) · [Download the MP4](https://github.com/tienlk2004/graindays26-tutorials/raw/refs/heads/main/GeoXPM-C-Loose-Sand-Collapse.mp4)
 
 ## Workshop materials
 
-- [Experiment notes and illustrated tutorial (PDF)](GeoXPM-Loose-Sand-Collapse-Combined.pdf) — the experiment notes come first, followed by the step-by-step GeoXPM guide.
-- [GeoXPM v0.61.1 Windows installer](GeoXPM_Installer_v0.61.1.exe) — the installer included with these workshop materials.
+- [Experiment notes and illustrated GeoXPM C tutorial (PDF)](GeoXPM-C-Loose-Sand-Collapse-Combined.pdf) — the experiment comes first (pages 1–4), followed by the GeoXPM C walkthrough (pages 5–11).
 
-## Download GeoXPM beta builds
+## Download GeoXPM
 
-To try newer versions of GeoXPM before general release, sign in to the [GeoXPM beta release portal](https://portal-staging.geoxpm.com/my/releases) and download a build listed for your account. Beta builds are for testing and may change.
+Sign in to the [GeoXPM download portal](https://portal-staging.geoxpm.com/my/releases) and download the GeoXPM C build available to your account. This repository does not distribute a Windows installer.
+
+## Legacy materials
+
+The previous PDF and video are still available in [`Legacy/`](Legacy/). They cover the earlier GeoXPM workflow.
