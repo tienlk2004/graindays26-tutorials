@@ -1,6 +1,6 @@
 # Grain Days 2026 — GeoXPM tutorials
 
-Follow the **Loose Sand Column Collapse** tutorial to build a 2D model in GeoXPM C, run the simulation, and explore the results in its built-in ParaView viewer.
+Follow the **Loose Sand Column Collapse** tutorial to build a 2D model in GeoXPM, run the simulation, and explore the results in its built-in viewer.
 
 ## Watch the tutorial
 
@@ -14,8 +14,4 @@ https://github.com/user-attachments/assets/83be1ae1-4afb-4558-9cbd-df19a56330b2
 
 ## Download GeoXPM
 
-Sign in to the [GeoXPM download portal](https://portal-staging.geoxpm.com/my/releases) and download the GeoXPM C build available to your account. This repository does not distribute a Windows installer.
-
-## Legacy materials
-
-The previous PDF and video are still available in [`Legacy/`](Legacy/). They cover the earlier GeoXPM workflow.
+Sign in to the [GeoXPM download portal](https://portal-staging.geoxpm.com/my/releases) and download the GeoXPM build available to your account.
