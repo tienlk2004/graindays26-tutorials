@@ -10,7 +10,7 @@ https://github.com/user-attachments/assets/83be1ae1-4afb-4558-9cbd-df19a56330b2
 
 ## Workshop materials
 
-- [Experiment notes and illustrated GeoXPM C tutorial (PDF)](GeoXPM-C-Loose-Sand-Collapse-Combined.pdf) — the experiment comes first (pages 1–4), followed by the GeoXPM C walkthrough (pages 5–11).
+- [Experiment notes and illustrated GeoXPM tutorial (PDF)](GeoXPM-C-Loose-Sand-Collapse-Combined.pdf) — the experiment comes first (pages 1–4), followed by the GeoXPM walkthrough (pages 5–11).
 
 ## Download GeoXPM
 
